@@ -12,3 +12,18 @@ enableRobotsTXT = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
+
+[[menu.main]]
+name = "About"
+url = "/about/"
+weight = 10
+
+[[menu.main]]
+name = "Services"
+url = "/services/"
+weight = 20
+
+[[menu.main]]
+name = "Contact"
+url = "/contact/"
+weight = 30
