@@ -1,0 +1,13 @@
+# Hugo build output
+/public/
+/resources/
+/.hugo_build.lock
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node (only if you ever add tooling later)
+node_modules/
