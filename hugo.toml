@@ -12,6 +12,10 @@ enableRobotsTXT = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
+  canonifyURLs = true
+  description = "Technology leadership, systems architecture, and execution-focused consulting."
+
+  images = ["/images/og-default.png"]
 
 [[menu.main]]
 name = "About"
