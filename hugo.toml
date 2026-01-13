@@ -1,3 +1,14 @@
-baseURL = 'https://example.org/'
-languageCode = 'en-us'
-title = 'My New Hugo Site'
+baseURL = "https://swital.ski/"
+languageCode = "en-us"
+title = "Swital"
+theme = "PaperMod"
+
+enableRobotsTXT = true
+
+[params]
+  author = "Anthony Switalski"
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
